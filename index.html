@@ -26,15 +26,27 @@
   <div class="card">
     <h2>Настройка в системе</h2>
     <pre>[xros]
-SigLevel = Optional TrustAll
+SigLevel = Required
 Server = https://artemkrytoi111.github.io/XrOS-Security-Updates/xros/os/$arch</pre>
     <p>Обновление системы: <code>sudo pacman -Syu</code></p>
   </div>
   <div class="card">
+    <h2>Переход production-ключа</h2>
+    <p>Production-ключ подписи репозитория меняется. Установленные системы
+    должны вручную установить переходный пакет <code>xros-keyring</code>:</p>
+    <pre>sudo pacman -Sy
+sudo pacman -S xros-keyring</pre>
+    <p>Подробнее — в документе
+    <a href="XROS-PRODUCTION-KEY-ROTATION-MANUAL-RECOVERY.md">ручного восстановления</a>.
+    Публичный ключ нового ключа:
+    <a href="xros-public-new.key">xros-public-new.key</a>.</p>
+  </div>
+  <div class="card">
     <h2>Что здесь лежит</h2>
-    <p>Пакеты xros-installer, xros-welcome, xros-branding, xros-cli и база
-    репозитория <code>xros.db.tar.gz</code> в каталоге
-    <code>xros/os/x86_64/</code>. Подробности — в
+    <p>Пакеты xros-installer, xros-welcome, xros-branding, xros-cli,
+    xros-keyring и база репозитория <code>xros.db.tar.gz</code> в каталоге
+    <code>xros/os/x86_64/</code>. Все пакеты и база подписаны
+    production-ключом XrOS (<code>SigLevel = Required</code>). Подробности — в
     <a href="https://github.com/Artemkrytoi111/XrOS-Security-Updates">README репозитория</a>.</p>
   </div>
   <p>Основной проект XrOS: <a href="https://github.com/Artemkrytoi111/XrOS">github.com/Artemkrytoi111/XrOS</a></p>
