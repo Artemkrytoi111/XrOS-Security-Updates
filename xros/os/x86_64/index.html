@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F6F9FC">
+<title>XrOS — репозиторий пакетов x86_64</title>
+<style>
+  :root { --bg:#F6F9FC; --text:#222; --heading:#0D0A26; --muted:#443D6B; --accent:#1793D1; --link:#0088CC; --purple:#7F3FBF; --border:#BBCCDD; --card-border:#DDD8EE; --radius:8px; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; font-size:17px; line-height:1.6; }
+  a { color:var(--link); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  code { background:#FFFFDD; border:1px solid #E8E0A0; border-radius:4px; padding:.1em .35em; font-size:.92em; font-family:ui-monospace,Consolas,monospace; }
+  pre { background:#ECF2F5; border:1px solid var(--border); border-radius:var(--radius); padding:1rem; overflow-x:auto; font-family:ui-monospace,Consolas,monospace; font-size:.92rem; }
+  .site-header { background:#333; border-bottom:4px solid #0088CC; }
+  .header-inner { display:flex; align-items:center; gap:.6rem; max-width:980px; margin:0 auto; padding:.55rem 1.25rem; min-height:64px; }
+  .brand { display:flex; align-items:center; gap:.6rem; color:#fff; font-weight:800; font-size:1.35rem; letter-spacing:.04em; }
+  .brand img { height:36px; width:auto; display:block; filter:drop-shadow(0 0 5px rgba(139,0,255,.55)); }
+  .brand small { color:#999; font-weight:500; font-size:.8rem; }
+  .container { max-width:980px; margin:0 auto; padding:0 1.25rem 3rem; }
+  .crumbs { color:var(--muted); font-size:.9rem; margin:1.5rem 0 0; }
+  h1 { font-size:1.9rem; line-height:1.2; color:var(--heading); margin:.6rem 0 1rem; padding-bottom:.5rem; border-bottom:1px solid #888; }
+  h2 { font-size:1.4rem; color:var(--heading); margin:2.2rem 0 .8rem; }
+  p { margin:.5rem 0 1rem; }
+  .muted { color:var(--muted); }
+  .table-wrap { overflow-x:auto; border:1px solid #BBB; border-radius:var(--radius); background:#fff; }
+  table { width:100%; border-collapse:collapse; min-width:640px; background:#fff; }
+  th, td { text-align:left; padding:.6rem 1rem; vertical-align:top; }
+  th { background:#EEE; border:1px solid #BBB; }
+  td { border:1px dotted #BBB; }
+  tr:last-child td { border-bottom:0; }
+  td:first-child, th:first-child { border-left:0; }
+  td:last-child, th:last-child { border-right:0; }
+  .note { background:#ECF2F5; border:1px solid var(--border); border-left:4px solid var(--accent); border-radius:var(--radius); padding:1rem 1.2rem; margin:1.2rem 0; }
+  .note.warn { border-left-color:#C9A227; background:#FFF8E1; }
+  details { background:#fff; border:1px solid var(--card-border); border-radius:var(--radius); padding:1rem 1.2rem; margin:1rem 0; }
+  details summary { cursor:pointer; font-weight:700; color:var(--heading); }
+  details pre { font-size:.85rem; margin:1rem 0 0; }
+  ul.files { list-style:none; padding:0; }
+  ul.files li { background:#fff; border:1px solid var(--card-border); border-radius:var(--radius); padding:.7rem 1rem; margin-bottom:.5rem; }
+  footer { border-top:1px solid #CFC6EA; background:#DCD4F0; padding:1.5rem 0; color:var(--muted); font-size:.92rem; }
+  footer .container { padding-bottom:0; }
+  footer a { color:var(--heading); }
+  @media (max-width:600px) { body { font-size:16px; } .brand small { display:none; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <span class="brand"><img src="https://artemkrytoi111.github.io/XrOS/packages/xros-branding/xros-logo-small.png" alt="Логотип XrOS" height="36">XrOS <small>репозиторий пакетов</small></span>
+  </div>
+</header>
+<main class="container">
+  <p class="crumbs"><a href="../../../">XrOS-Security-Updates</a> / <a href="../../">xros</a> / <a href="../">os</a> / x86_64</p>
+  <h1>Пакеты репозитория [xros]</h1>
+  <p class="muted">Архитектура <strong>x86_64</strong>. Репозиторий pacman для XrOS: пакеты подписаны production-ключом GPG, <code>SigLevel = Required</code>.</p>
+
+  <h2>Пакеты</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Пакет</th><th>Версия</th><th>Арх.</th><th>Размер</th><th>Файлы</th></tr></thead>
+      <tbody>
+        <tr><td>xros-branding</td><td>1.0-2</td><td>any</td><td>4,0 МБ</td><td><a href="xros-branding-1.0-2-any.pkg.tar.zst">пакет</a> · <a href="xros-branding-1.0-2-any.pkg.tar.zst.sig">.sig</a></td></tr>
+        <tr><td>xros-cli</td><td>1.0-2</td><td>x86_64</td><td>224 КБ</td><td><a href="xros-cli-1.0-2-x86_64.pkg.tar.zst">пакет</a> · <a href="xros-cli-1.0-2-x86_64.pkg.tar.zst.sig">.sig</a></td></tr>
+        <tr><td>xros-installer</td><td>1.0-6</td><td>x86_64</td><td>3,6 МБ</td><td><a href="xros-installer-1.0-6-x86_64.pkg.tar.zst">пакет</a> · <a href="xros-installer-1.0-6-x86_64.pkg.tar.zst.sig">.sig</a></td></tr>
+        <tr><td>xros-keyring</td><td>1.0-1</td><td>any</td><td>6,0 КБ</td><td><a href="xros-keyring-1.0-1-any.pkg.tar.zst">пакет</a> · <a href="xros-keyring-1.0-1-any.pkg.tar.zst.sig">.sig</a></td></tr>
+        <tr><td>xros-welcome</td><td>1.0-3</td><td>any</td><td>8,5 КБ</td><td><a href="xros-welcome-1.0-3-any.pkg.tar.zst">пакет</a> · <a href="xros-welcome-1.0-3-any.pkg.tar.zst.sig">.sig</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Файлы репозитория</h2>
+  <ul class="files">
+    <li><a href="xros.db.tar.gz">xros.db.tar.gz</a> (1,6 КБ) · <a href="xros.db.tar.gz.sig">.sig</a> — база пакетов для pacman</li>
+    <li><a href="xros.files.tar.gz">xros.files.tar.gz</a> (2,2 КБ) · <a href="xros.files.tar.gz.sig">.sig</a> — список файлов пакетов</li>
+    <li><a href="xros-sources.manifest">xros-sources.manifest</a> (6,0 КБ) · <a href="xros-sources.manifest.sig">.sig</a> — манифест исходников</li>
+  </ul>
+
+  <details>
+    <summary>SHA-256</summary>
+    <pre>c9f30df16e9c11641304c3ee887c854612bc0046ae8da4d797a4c8ec908c4948  xros-branding-1.0-2-any.pkg.tar.zst
+1b5b87a46f3be88913e020e4f4c848ba2494be86dd58d593d5eb5e0d13d5a470  xros-cli-1.0-2-x86_64.pkg.tar.zst
+ea1f3d83c26dc29d5558ed3c434f9baac1b0a641cdf14b6259e28bf1bf04db99  xros-installer-1.0-6-x86_64.pkg.tar.zst
+3e2148f19322996451acf430dfe4c98a25d57f1ecb772ccf79a8a5993b532d52  xros-keyring-1.0-1-any.pkg.tar.zst
+f4263d70a8673a1702f8f881f94f72a6f652992c66dccac14d43aa8bf7aa7c38  xros-welcome-1.0-3-any.pkg.tar.zst
+d9c4c7c580c5a9ea7c2305184ede0b1948d30ddd352d9632cba66ca195ef900d  xros.db.tar.gz
+1bf76510a7ed0855e98b5a057f1fa999f5b505ae697bf87b86090ccbd1ebd136  xros.files.tar.gz
+96bf57ab3bb662a1fd3fa01f8a1e42c74576d43301453187a9b0061a5c9d857f  xros-sources.manifest</pre>
+  </details>
+
+  <h2>Как подключить</h2>
+  <p>В <code>/etc/pacman.conf</code>:</p>
+  <pre>[xros]
+SigLevel = Required
+Server = https://artemkrytoi111.github.io/XrOS-Security-Updates/xros/os/$arch</pre>
+  <div class="note warn"><strong>Переход ключа.</strong> Production-ключ подписи репозитория меняется: установленные системы должны вручную установить переходный пакет <code>xros-keyring</code> (<code>sudo pacman -Sy</code>, затем <code>sudo pacman -S xros-keyring</code>). Переходный период — до 13.12.2026. Подробнее — на странице <a href="https://artemkrytoi111.github.io/XrOS/security.html">безопасности</a>.</div>
+  <div class="note"><strong>Подписи.</strong> Пакеты и базы подписаны production-ключом XrOS, отпечаток <code>B16629E8B17270764AED33013D1718A6EE45C94C</code>. Новый ключ: <code>9E71EDB1A341779B7F0B99EAD1A3963AA4E45CEB</code>.</div>
+</main>
+<footer>
+  <div class="container">
+    <a href="https://artemkrytoi111.github.io/XrOS/">Сайт XrOS</a> ·
+    <a href="https://github.com/Artemkrytoi111/XrOS">GitHub — XrOS</a> ·
+    <a href="https://github.com/Artemkrytoi111/XrOS-Security-Updates">GitHub — XrOS-Security-Updates</a><br>
+    XrOS Project · репозиторий [xros]
+  </div>
+</footer>
+</body>
+</html>
