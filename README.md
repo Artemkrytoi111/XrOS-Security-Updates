@@ -1,6 +1,6 @@
 # XrOS — репозиторий обновлений безопасности
 
-Это официальный репозиторий обновлений безопасности **XrOS 1.0 Diamond**.
+Это официальный репозиторий обновлений безопасности **XrOS Diamond 1.2beta**.
 
 Установленная система XrOS скачивает отсюда обновления собственных
 пакетов XrOS через pacman (репозиторий `xros`):
@@ -28,14 +28,32 @@ xros/os/x86_64/
   xros-sources.manifest.sig  — подпись manifest
 ```
 
-Текущие версии: xros-installer 1.0-6, xros-welcome 1.0-3,
-xros-branding 1.0-2, xros-cli 1.0-2, xros-keyring 1.0-1.
+Текущие версии в основном проекте XrOS: xros-installer 1.0-8,
+xros-welcome 1.0-5, xros-branding 1.0-3, xros-cli 1.0-2,
+xros-keyring 1.0-1.
+
+> **Статус публикации (30.11.2026):** новые версии (installer 1.0-8,
+> welcome 1.0-5, branding 1.0-3) ещё НЕ опубликованы в `xros/os/x86_64/`:
+> собран только пакет installer 1.0-8; welcome 1.0-5 и branding 1.0-3
+> пока не собраны, а подпись возможна только на машине с секретным
+> ключом (см. `.pending-update/`).
+> В живом репозитории пока остаются подписанные пакеты предыдущих
+> версий: xros-installer 1.0-6, xros-welcome 1.0-3, xros-branding 1.0-2,
+> xros-cli 1.0-2, xros-keyring 1.0-1.
 
 ## Переход production-ключа (важно для установленных систем)
 
-Production-ключ подписи репозитория меняется со старого
-`B16629E8B17270764AED33013D1718A6EE45C94C` на новый
-`9E71EDB1A341779B7F0B99EAD1A3963AA4E45CEB`.
+> **Исправление (30.11.2026).** Действующий production-ключ подписи
+> репозитория — `6581D371F57842A8AE1DED4D5FF560A5652F1A98`
+> (`XrOS Production <sign@xros.invalid>`, создан 29.11.2026).
+> Ранее в этом документе и в документе ручного восстановления был
+> указан другой «новый» ключ
+> `9E71EDB1A341779B7F0B99EAD1A3963AA4E45CEB` — этот переход не вступил
+> в силу и **отменён**: ключ `9E71EDB1…` не подписывает пакеты и не
+> является production-ключом. Живые пакеты в репозитории пока подписаны
+> старым ключом `B16629E8B17270764AED33013D1718A6EE45C94C`; после
+> переподписи production-ключом `6581D371…` подписи обновятся.
+> Системам следует доверять именно ключу `6581D371…`.
 
 Переходный пакет `xros-keyring` (подписан старым ключом) доставляет
 новый публичный ключ в установленные системы. Установите его вручную,
@@ -49,10 +67,11 @@ sudo pacman -S xros-keyring
 Подробнее — в документе ручного восстановления:
 [XROS-PRODUCTION-KEY-ROTATION-MANUAL-RECOVERY.md](XROS-PRODUCTION-KEY-ROTATION-MANUAL-RECOVERY.md).
 
-Публичный ключ нового production-ключа:
+Публичный ключ действующего production-ключа:
 [xros-public-new.key](xros-public-new.key)
-(отпечаток `9E71EDB1A341779B7F0B99EAD1A3963AA4E45CEB`,
-SHA-256 `3ffb45e5bf500c51590088621632a48b0c7ab0ba84eb846f295b624f128e5d5e`).
+(отпечаток `6581D371F57842A8AE1DED4D5FF560A5652F1A98`,
+SHA-256 `984ae0df1b8e2832b2988002e51f79a2d5b71975658dd2192c3544bd448f4662`).
+Ключ подписи (subkey): `C405DC2C3742F086A191F780A6F75FF497719FF1`.
 
 ## Как обновить систему
 
@@ -94,11 +113,17 @@ sudo pacman -Syu
 
 Пакеты XrOS подписываются production-ключом проекта (Ed25519):
 
-- Отпечаток действующего ключа: `B16629E8B17270764AED33013D1718A6EE45C94C`
-- Владелец: `XrOS Project (XrOS Security Updates) <xros@xros.example>`
+- Отпечаток действующего ключа: `6581D371F57842A8AE1DED4D5FF560A5652F1A98`
+- Владелец: `XrOS Production <sign@xros.invalid>`
+- Ключ подписи (subkey): `C405DC2C3742F086A191F780A6F75FF497719FF1`
 - Публичный ключ действующего ключа: в пакете `xros-keyring` и в
-  основном репозитории XrOS (`xros-gpg-prod/xros-public.key`).
-- Публичный ключ нового ключа (переход): [xros-public-new.key](xros-public-new.key).
+  основном репозитории XrOS (`xros-gpg-prod/xros-public.key`), а также
+  [xros-public-new.key](xros-public-new.key).
+- Старый ключ `B16629E8B17270764AED33013D1718A6EE45C94C`
+  (`XrOS Project (XrOS Security Updates) <xros@xros.example>`) пока
+  подписывает живые пакеты в этом репозитории; после переподписи
+  production-ключом подписи обновятся. Ключ `9E71EDB1…` не является
+  production-ключом (см. исправление выше).
 
 Все пакеты и база репозитория подписаны; в системе
 `SigLevel = Required` — неподписанные пакеты отклоняются.

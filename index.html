@@ -20,7 +20,7 @@
 <body>
 <div class="wrap">
   <h1>XrOS <span>— обновления безопасности</span></h1>
-  <p>Официальный репозиторий обновлений безопасности XrOS 1.0 Diamond.
+  <p>Официальный репозиторий обновлений безопасности XrOS Diamond 1.2beta.
   Установленная система скачивает отсюда обновления собственных пакетов
   XrOS через pacman.</p>
   <div class="card">
@@ -32,14 +32,18 @@ Server = https://artemkrytoi111.github.io/XrOS-Security-Updates/xros/os/$arch</p
   </div>
   <div class="card">
     <h2>Переход production-ключа</h2>
-    <p>Production-ключ подписи репозитория меняется. Установленные системы
+    <p>Действующий production-ключ подписи репозитория:
+    <code>6581D371F57842A8AE1DED4D5FF560A5652F1A98</code>
+    (<code>XrOS Production &lt;sign@xros.invalid&gt;</code>). Установленные системы
     должны вручную установить переходный пакет <code>xros-keyring</code>:</p>
     <pre>sudo pacman -Sy
 sudo pacman -S xros-keyring</pre>
     <p>Подробнее — в документе
     <a href="XROS-PRODUCTION-KEY-ROTATION-MANUAL-RECOVERY.md">ручного восстановления</a>.
-    Публичный ключ нового ключа:
-    <a href="xros-public-new.key">xros-public-new.key</a>.</p>
+    Публичный ключ действующего ключа:
+    <a href="xros-public-new.key">xros-public-new.key</a>.
+    Внимание: ранее указанный ключ <code>9E71EDB1…</code> production-ключом
+    не является — переход к нему отменён.</p>
   </div>
   <div class="card">
     <h2>Что здесь лежит</h2>
