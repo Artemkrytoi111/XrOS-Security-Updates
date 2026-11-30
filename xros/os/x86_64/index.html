@@ -94,8 +94,9 @@ d9c4c7c580c5a9ea7c2305184ede0b1948d30ddd352d9632cba66ca195ef900d  xros.db.tar.gz
   <pre>[xros]
 SigLevel = Required
 Server = https://artemkrytoi111.github.io/XrOS-Security-Updates/xros/os/$arch</pre>
-  <div class="note warn"><strong>Переход ключа.</strong> Production-ключ подписи репозитория меняется: установленные системы должны вручную установить переходный пакет <code>xros-keyring</code> (<code>sudo pacman -Sy</code>, затем <code>sudo pacman -S xros-keyring</code>). Переходный период — до 13.12.2026. Подробнее — на странице <a href="https://artemkrytoi111.github.io/XrOS/security.html">безопасности</a>.</div>
-  <div class="note"><strong>Подписи.</strong> Пакеты и базы подписаны production-ключом XrOS, отпечаток <code>B16629E8B17270764AED33013D1718A6EE45C94C</code>. Новый ключ: <code>9E71EDB1A341779B7F0B99EAD1A3963AA4E45CEB</code>.</div>
+  <div class="note warn"><strong>Ожидается обновление.</strong> В основном проекте готовы новые версии пакетов: xros-installer 1.0-8, xros-welcome 1.0-5, xros-branding 1.0-3. Они пока не подписаны production-ключом и не опубликованы здесь; таблица ниже отражает живые подписанные пакеты.</div>
+  <div class="note warn"><strong>Переход ключа.</strong> Действующий production-ключ — <code>6581D371F57842A8AE1DED4D5FF560A5652F1A98</code> (<code>XrOS Production &lt;sign@xros.invalid&gt;</code>). Установленные системы должны вручную установить переходный пакет <code>xros-keyring</code> (<code>sudo pacman -Sy</code>, затем <code>sudo pacman -S xros-keyring</code>). Ранее указанный ключ <code>9E71EDB1…</code> production-ключом не является — переход к нему отменён. Подробнее — на странице <a href="https://artemkrytoi111.github.io/XrOS/security.html">безопасности</a>.</div>
+  <div class="note"><strong>Подписи.</strong> Живые пакеты и базы пока подписаны старым ключом XrOS, отпечаток <code>B16629E8B17270764AED33013D1718A6EE45C94C</code>; после переподписи подписи будут от production-ключа <code>6581D371F57842A8AE1DED4D5FF560A5652F1A98</code>.</div>
 </main>
 <footer>
   <div class="container">
